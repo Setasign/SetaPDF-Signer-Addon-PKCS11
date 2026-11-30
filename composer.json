@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "php": ">=7.4 <=8.5.99999",
+        "php": ">=7.4 <8.7",
         "setasign/setapdf-signer": "^2.47"
     },
     "autoload": {

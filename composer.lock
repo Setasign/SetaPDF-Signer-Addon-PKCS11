@@ -4,17 +4,17 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2ed67d7a3c6419c39c04ae5a9bfd33cc",
+    "content-hash": "75c0b175465a99d1bc5b2064d11aefd0",
     "packages": [
         {
             "name": "setasign/setapdf-core",
-            "version": "2.50.0.2246",
+            "version": "2.53.0.2374",
             "dist": {
                 "type": "zip",
-                "url": "https://www.setasign.com/downloads/7045320/SetaPDF-Core_2.50.0.2246-without-demos.zip"
+                "url": "https://www.setasign.com/downloads/7159751/SetaPDF-Core_2.53.0.2374-without-demos.zip"
             },
             "require": {
-                "php": ">=7.1 <=8.5.99999"
+                "php": ">=7.2 <8.7"
             },
             "type": "library",
             "autoload": {
@@ -34,18 +34,18 @@
             "support": {
                 "email": "support@setasign.com"
             },
-            "time": "2026-01-15T00:00:00+00:00"
+            "time": "2026-09-16T00:00:00+00:00"
         },
         {
             "name": "setasign/setapdf-signer",
-            "version": "2.50.0.2246",
+            "version": "2.53.0.2374",
             "dist": {
                 "type": "zip",
-                "url": "https://www.setasign.com/downloads/7045307/SetaPDF-Signer_2.50.0.2246-without-core.zip"
+                "url": "https://www.setasign.com/downloads/7159758/SetaPDF-Signer_2.53.0.2374-without-core.zip"
             },
             "require": {
-                "php": ">=7.1 <=8.5.99999",
-                "setasign/setapdf-core": "2.50.0.2246"
+                "php": ">=7.2 <8.7",
+                "setasign/setapdf-core": "2.53.0.2374"
             },
             "type": "library",
             "autoload": {
@@ -65,18 +65,18 @@
             "support": {
                 "email": "support@setasign.com"
             },
-            "time": "2026-01-15T00:00:00+00:00"
+            "time": "2026-09-16T00:00:00+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=7.4"
+        "php": ">=7.4 <8.7"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.2.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }

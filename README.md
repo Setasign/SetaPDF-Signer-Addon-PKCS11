@@ -79,7 +79,7 @@ A simple complete signature process would look like this:
     $module = new setasign\SetaPDF\Signer\Module\Pkcs11\Module($skey);
     $module->setCertificate('path/to/setapdf.pem');
     $module->setPssPadding();
-    $module->setDigest(SetaPDF_Signer_Digest::SHA_512);
+    $module->setDigest(\setasign\SetaPDF2\Signer\Digest::SHA_512);
 
     $fileToSign = 'path/to/Laboratory-Report.pdf';
 
